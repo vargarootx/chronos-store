@@ -1,2 +1,5 @@
 # chronos-store
-Lightweight RabbitMQ utilities and helpers (chronos-store)
+
+Lightweight `RabbitMQ` utilities maintained by @vargarootx.
+
+- Focus: Docs as code: examples that run in CI.
